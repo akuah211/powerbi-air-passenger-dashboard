@@ -1,34 +1,26 @@
-Power BI Air Passenger Analysis Dashboard
+# Power BI Air Passenger Analysis Dashboard
 
-Overview
+## Overview
 
-This project involved analysing historical air passenger data using Power BI. The objective was to explore passenger trends over time and identify seasonal demand patterns by creating interactive visualisations and dashboards. The project focused on transforming raw data into meaningful insights to support data-driven decision-making.
+This project involved analysing historical air passenger data using Power BI and Excel. The objective was to explore passenger growth over time and identify seasonal demand patterns by creating interactive dashboards and visualisations to support data-driven insights.
 
-Skills Demonstrated
+## Skills Demonstrated
 
-Power BI
+- Power BI
+- Data Visualisation
+- Dashboard Design
+- Data Analysis
+- Business Analysis
+- Trend Analysis
+- Interactive Reporting
+- Data Interpretation
 
-Data Visualisation
+## Tools Used
 
-Dashboard Design
+- Power BI
+- Microsoft Excel
 
-Data Analysis
+## Conclusion
 
-Trend Analysis
-
-Business Analysis
-
-Interactive Reporting
-
-Data Interpretation
-
-Tools Used
-
-Power BI
-
-Microsoft Excel
-
-Conclusion
-
-Through this analysis, I identified key trends in passenger growth across the dataset. The results showed that passenger numbers increased from 1949 to 1950, indicating overall growth in air travel demand. Monthly trends revealed stronger passenger volumes during the summer months compared with winter months, highlighting seasonal travel patterns. This project strengthened my ability to use Power BI to analyse data, create interactive dashboards and communicate business insights effectively.
+Through this analysis, I identified key trends in passenger numbers across the dataset. The results showed that passenger numbers increased from 1949 to 1950, indicating overall growth in air travel demand, while monthly trends revealed stronger passenger volumes during the summer months compared with winter months. This project strengthened my ability to use Power BI to analyse data, create interactive dashboards and communicate business insights effectively.
 
